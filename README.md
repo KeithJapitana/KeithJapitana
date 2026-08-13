@@ -119,14 +119,14 @@ Stratium Software Group   Freelance Frontend Web Developer              2019 –
 
 <div align="center">
 
-<img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KeithJapitana&theme=tokyonight&v=2" />
+<img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KeithJapitana&theme=tokyonight&v=3" />
 
 </div>
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KeithJapitana&theme=tokyonight&v=2" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KeithJapitana&theme=tokyonight&v=2" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KeithJapitana&theme=tokyonight&v=3" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KeithJapitana&theme=tokyonight&v=3" />
 
 </div>
 
