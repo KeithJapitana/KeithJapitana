@@ -4,12 +4,10 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-synthtrix.com-020617?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1e40af)](https://synthtrix.com)
-[![Email](https://img.shields.io/badge/Email-keithjapitana@gmail.com-020617?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e40af)](mailto:keithjapitana@gmail.com)
+[![Email](https://img.shields.io/badge/Email-keithjapitana1996@gmail.com-020617?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e40af)](mailto:keithjapitana1996@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-keithjapitana-020617?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e40af)](https://linkedin.com/in/keithjapitana)
 
 ![](https://img.shields.io/badge/Experience-5%2B%20Years-020617?style=for-the-badge&labelColor=1e40af&color=020617)
-![](https://img.shields.io/badge/Projects-10%2B-020617?style=for-the-badge&labelColor=1e40af&color=020617)
-![](https://img.shields.io/badge/Countries-3-020617?style=for-the-badge&labelColor=1e40af&color=020617)
 
 </div>
 
@@ -26,7 +24,7 @@ I don't just build websites. I build the full system around them — automated c
 ```
 🔭 Currently building  →  Synthtrix — AI-powered marketing & automation systems
 🤖 Daily tools         →  Claude Code, N8N, Vapi.ai, MCP, GoHighLevel
-🌱 Currently learning  →  Next.js 15, AI Agent Frameworks, Supabase Edge Functions
+🌱 Currently learning  →  Next.js App Router, AI Agent Frameworks, Supabase Edge Functions
 ⚡ Core focus          →  Revenue-driven automation, CRM systems, full stack web apps
 📍 Location            →  Silay City, Negros Occidental, Philippines
 ```
@@ -117,21 +115,6 @@ Stratium Software Group   Freelance Frontend Web Developer              2019 –
 
 ---
 
-## 📊 GITHUB STATS
-
-<div align="center">
-
-<img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KeithJapitana&theme=tokyonight" />
-
-</div>
-
-<div align="center">
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KeithJapitana&theme=tokyonight" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KeithJapitana&theme=tokyonight" />
-
-</div>
-
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=KeithJapitana&style=flat&color=blue&label=Profile+Views" />
@@ -145,6 +128,6 @@ Stratium Software Group   Freelance Frontend Web Developer              2019 –
 <p>
   <code>© SYNTHTRIX</code> · 
   <a href="https://synthtrix.com">synthtrix.com</a> · 
-  <a href="mailto:keithjapitana@gmail.com">keithjapitana@gmail.com</a>
+  <a href="mailto:keithjapitana1996@gmail.com">keithjapitana1996@gmail.com</a>
 </p>
 </div>
